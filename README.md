@@ -39,5 +39,3 @@ Abra <http://127.0.0.1:5000>.
 - [ ] Mostrar o resultado na tela: o cálculo é feito, mas o template ainda não recebe a variável `resultado`.
 - [ ] Validar os dados também no servidor.
 - [ ] Preencher a página da equipe.
-
-A primeira tentativa está em [calculadora_imc](https://github.com/ManuelaMariano/calculadora_imc).
