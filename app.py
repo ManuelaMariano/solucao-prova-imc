@@ -10,9 +10,19 @@ def pagina_inicial():
 
     if request.method == 'POST':
 
-        nome = request.form['nome']
-        altura = float(request.form['altura'])
-        peso = float(request.form['peso'])
+        nome = request.form.get('nome', '').strip()
+
+        # Os mesmos limites do formulário, conferidos também no servidor
+        try:
+            altura = float(request.form.get('altura', ''))
+            peso = float(request.form.get('peso', ''))
+            valido = nome != '' and 0.5 <= altura <= 2.5 and 1 <= peso <= 300
+        except ValueError:
+            valido = False
+
+        if not valido:
+            erro = 'Informe o nome, um peso de 1 a 300 kg e uma altura de 0,5 a 2,5 m.'
+            return render_template('index.html', resultado=False, erro=erro)
 
         imc = peso / (altura * altura)
 
@@ -34,6 +44,7 @@ def pagina_inicial():
 
         return render_template(
             'index.html',
+            resultado=True,
             nome=nome,
             altura=altura,
             peso=peso,

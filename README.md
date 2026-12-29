@@ -2,11 +2,11 @@
 
 Aplicação em Flask que recebe nome, peso e altura, calcula o índice de massa corporal e o classifica em uma faixa. Exercício de prova do curso de Gestão da Tecnologia da Informação da FATEC Jaú.
 
-![Formulário da calculadora](docs/formulario.png)
+![Resultado da calculadora](docs/resultado.png)
 
 ## Funcionalidades
 
-- Formulário com limites para peso e altura.
+- Formulário com limites para peso e altura, conferidos também no servidor.
 - Cálculo do IMC no servidor.
 - Classificação em quatro faixas, cada uma com sua cor.
 
@@ -36,6 +36,4 @@ Abra <http://127.0.0.1:5000>.
 
 ## Próximos passos
 
-- [ ] Mostrar o resultado na tela: o cálculo é feito, mas o template ainda não recebe a variável `resultado`.
-- [ ] Validar os dados também no servidor.
 - [ ] Preencher a página da equipe.
